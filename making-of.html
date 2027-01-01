@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-6897836572285274">
+<title>How to build a theatre that cheats fairly | Death Escape</title>
+<meta name="description" content="The design rules behind the traps of Death Escape: why nothing is random, how much time you get, and how every level is tested.">
+<link rel="canonical" href="https://zeelkheni.github.io/making-of.html">
+<meta property="og:title" content="How to build a theatre that cheats fairly | Death Escape"><meta property="og:description" content="The design rules behind the traps of Death Escape: why nothing is random, how much time you get, and how every level is tested."><meta property="og:image" content="https://zeelkheni.github.io/title.png"><meta property="og:url" content="https://zeelkheni.github.io/making-of.html"><meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><a class="logo" href="/">Death Escape</a><nav aria-label="Site"><a href="/how-to-play.html">How to play</a><a href="/guide.html">Level guide</a><a href="/traps.html">Traps</a><a href="/scoring.html">Scoring</a><a href="/making-of.html" aria-current="page">Making of</a></nav><a class="go small" href="/Death-Escape/">Play</a></header>
+<main id="main">
+<h1>How to build a theatre that cheats fairly</h1>
+<p class="lead">A trap game has a simple problem. If the traps are honest they surprise nobody, and if they are not, people leave. These are the rules we wrote down so that Death Escape could lie to you without being unfair.</p>
+<h2>The same lie every time</h2>
+<p>Nothing in the game is random. A trapdoor does not open “sometimes”. It opens when you pass one particular spot, after the same delay, every single time. That is what turns a nasty surprise into a puzzle. The first failure is a joke on you. The second is information.</p>
+<p>To keep that promise, the rules of the stage run on a clock of their own, 120 steps in every second, whatever your screen is doing. A slow phone may show fewer pictures, but the piano still arrives on the same step.</p>
+<h2>Gold never lies</h2>
+<p>We allow the theatre to lie about almost everything: walls, doors, arrows, even the end of the show. One thing has to stay true or you would have nothing to hold on to. In the normal game an edge lit in gold is solid, and it goes dark in the same picture in which the floor stops being there.</p>
+<img src="/levels/2-2.jpg" width="800" height="450" alt="In level 2-2 the gold edge follows the dark boards, not the lit ones" loading="lazy">
+<p>Act two leans on this rule hard. In one level only the lit boards exist, and in the next only the dark ones do. Players who watch the light fall in. Players who watch the edge walk across.</p>
+<h2>You have to be able to see it coming</h2>
+<p>Whatever hurts you must have been in view for at least half a second, and heavy blows give a warning of about six tenths of a second: a shadow, a squeak, a lean. That is short enough to catch you the first time and long enough to react to once you know.</p>
+<p>The stage has real depth, so scenery can swing in from behind you and fall towards the audience. That is good for surprises and bad for clarity. So everything you can stand on lies on one flat line, and the shadow of anything that falls lands exactly where it will hit.</p>
+<h2>Every level breaks one habit</h2>
+<p>Before a level was built, it had to answer one question: which habit does it punish? In <a href="/act-1.html#l1-1">1-1</a> it is trusting the floor. In <a href="/act-1.html#l1-5">1-5</a> it is jumping as soon as the floor drops, which is precisely what 1-1 taught. In <a href="/act-4.html#l4-2">4-2</a> it is believing signs.</p>
+<p>Later levels are mostly arguments with earlier ones. The rolling piano is a danger, then a step, then an exit, then something you drown on purpose to raise the water.</p>
+<h2>Small mistakes are forgiven</h2>
+<p>The tricks are meant to be hard. The jumping is not. You can press jump a tenth of a second after leaving an edge and it still works, and a press just before landing is remembered. If your idea is right, a clumsy thumb should not be what stops you.</p>
+<h2>Back in less than half a second</h2>
+<p>Failing is most of what you do here, so it has to be quick. The picture closes, opens, and you are standing at the start again. We also try to put the nastiest trap in the first half of a level, so that learning it does not mean replaying everything before it.</p>
+<h2>How the levels are tested</h2>
+<p>Every level has a recorded solution that a small program plays from start to finish with the same three buttons you have. If a change to the game breaks a level, the program does not arrive and we know at once.</p>
+<p>The program also plays badly on purpose. It makes the mistakes a new player is likely to make, such as holding right, running from the piano or jumping too early, and checks that each one fails in the way it should. And it presses late, to make sure that a good idea with slow fingers still gets through.</p>
+<p>What a program cannot tell is whether a level is funny. If you meet a trap that is only annoying, please <a href="https://github.com/ZeelKheni/Death-Escape/issues">tell us which one</a>.</p>
+</main>
+<footer><p><strong>Death Escape</strong> is a free browser game by ZeelKheni.</p><nav aria-label="More"><a href="/about.html">About and contact</a><a href="/privacy.html">Privacy policy</a><a href="/how-to-play.html">How to play</a><a href="/guide.html">Level guide</a><a href="/traps.html">Traps</a><a href="/scoring.html">Scoring</a><a href="/making-of.html">Making of</a></nav></footer>
+</body>
+</html>
